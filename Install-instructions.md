@@ -1,6 +1,4 @@
-# Ubuntu/Debian family
-
-## Prerequisites
+# Prerequisites
 
 In order to use TLPUI, make sure TLP is installed first
 
@@ -8,6 +6,8 @@ In order to use TLPUI, make sure TLP is installed first
   sudo apt install tlp tlp-rdw
   sudo tlp start
   ```
+
+# Ubuntu/Debian family
 
 ## Prebuild packages (third party)
 
