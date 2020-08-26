@@ -1,3 +1,3 @@
 # Install TLPUI
 
-[On Ubuntu/Debian family](Debian.md)
+[On Ubuntu/Debian family](https://github.com/d4nj1/TLPUI/wiki/Debian)
