@@ -11,7 +11,7 @@ In order to use TLPUI, make sure TLP is installed first
 
 ## Prebuild packages (third party)
 
-These packages are not created by TLPUI author himself, but linuxuprising is a known organisation/website who also providing many other PPAs.
+These packages are not created by TLPUI author himself, but linuxuprising is a known organisation/website who is also providing many other PPAs.
 
   ```
   sudo add-apt-repository -y ppa:linuxuprising/apps
