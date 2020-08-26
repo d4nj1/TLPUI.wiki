@@ -9,7 +9,7 @@ In order to use TLPUI, make sure TLP is installed first
   sudo tlp start
   ```
 
-## Run with plain Python
+## Run with plain Python3
 
 If you run in to issues when calling TLPUI with `python -m tlpui`, please try to solve by installing the following dependencies.
 
