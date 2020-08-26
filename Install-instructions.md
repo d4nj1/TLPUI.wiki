@@ -8,7 +8,7 @@ In order to use TLPUI, make sure TLP is installed first
   sudo tlp start
   ```
 
-# Run with Python 3
+# Python 3
 
 * Download and extract ZIP or pull repository
 * Open terminal and go to specific folder
