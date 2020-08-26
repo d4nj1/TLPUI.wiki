@@ -1,22 +1,28 @@
-# Ubuntu/Debian family
-
-## Prerequisites
+# Prerequisites
 
 In order to use TLPUI, make sure TLP is installed first
 
+*Debian*
   ```
   sudo apt install tlp tlp-rdw
   sudo tlp start
   ```
 
-## Run with Python3
+# Run with Python 3
+
+* Download and extract ZIP or pull repository
+* Open terminal and go to specific folder
+* Type: `python3 -m tlpui`
 
 If you run in to issues when calling TLPUI with `python -m tlpui`, please try to solve by installing the following dependencies.
 
-```
-sudo apt install libcairo2-dev libgirepository1.0-dev
-pip install pycairo>=1.18.1 PyGObject>=3.34.0 
-```
+*Debian*
+  ```
+  sudo apt install libcairo2-dev libgirepository1.0-dev
+  pip install pycairo>=1.18.1 PyGObject>=3.34.0 
+  ```
+
+# Ubuntu/Debian family
 
 ## Prebuild packages (third party)
 
