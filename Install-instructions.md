@@ -9,6 +9,15 @@ In order to use TLPUI, make sure TLP is installed first
   sudo tlp start
   ```
 
+## Run with plain Python
+
+If you run in to issues when calling TLPUI with `python -m tlpui`, please try to solve by installing the following dependencies.
+
+```
+sudo apt install libcairo2-dev libgirepository1.0-dev
+pip install pycairo>=1.18.1 PyGObject>=3.34.0 
+```
+
 ## Prebuild packages (third party)
 
 These packages are not created by TLPUI author himself, but linuxuprising is a known organisation/website who is also providing many other PPAs.
@@ -19,7 +28,7 @@ These packages are not created by TLPUI author himself, but linuxuprising is a k
   sudo apt install tlpui
   ```
 
-## Build and install TLPUI from sources
+## Build and install TLPUI deb package from sources
   
   - Install dependencies
   
