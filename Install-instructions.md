@@ -24,7 +24,7 @@ If you run in to issues when calling TLPUI with `python -m tlpui`, please try to
 
 # Ubuntu/Debian family
 
-## Prebuild packages (third party)
+## Ubuntu PPA with prebuild packages (third party)
 
 These packages are not created by TLPUI author himself, but linuxuprising is a known organisation/website who is also providing many other PPAs.
 
