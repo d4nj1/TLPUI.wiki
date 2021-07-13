@@ -36,13 +36,21 @@ These packages are not created by TLPUI author himself, but linuxuprising is a k
 
 ## Build and install TLPUI deb package from sources
   
-  - Install dependencies
-  
+### Install dependencies
+
+  - Ubuntu until 20.10
+
   ```
-  sudo apt install python3-gi git python3-setuptools python3-stdeb
+  sudo apt install python3-gi git python3-setuptools python3-stdeb python-all dh-python
+  ```
+
+  - Ubuntu since 21.04 and Debian bullseye
+
+  ```
+  sudo apt install python3-gi git python3-setuptools python3-stdeb dh-python
   ```
   
-  - Clone TLPUI and build a .deb package
+### Clone TLPUI and build a .deb package
   
   ```
   git clone https://github.com/d4nj1/TLPUI
