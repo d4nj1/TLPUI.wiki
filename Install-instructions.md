@@ -64,3 +64,7 @@ These packages are not created by TLPUI author himself, but linuxuprising is a k
   ```
   tlpui
   ```
+
+# Arch Linux
+
+AUR package can be found [here](https://aur.archlinux.org/packages/tlpui/).
