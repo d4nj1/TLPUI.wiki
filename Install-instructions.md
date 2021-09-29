@@ -67,4 +67,6 @@ These packages are not created by TLPUI author himself, but linuxuprising is a k
 
 # Arch Linux
 
-AUR package can be found [here](https://aur.archlinux.org/packages/tlpui/).
+[tlpui](https://aur.archlinux.org/packages/tlpui/) - Stable release.
+
+[tlpui-git](https://aur.archlinux.org/packages/tlpui-git) - If you always want to use the latest and greatest master branch version from TLPUI repository.
