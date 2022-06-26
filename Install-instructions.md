@@ -19,7 +19,13 @@ If you run in to issues when calling TLPUI with `python -m tlpui`, please try to
 *Debian*
   ```
   sudo apt install libcairo2-dev libgirepository1.0-dev
-  pip install pycairo>=1.18.1 PyGObject>=3.34.0 
+  pip install pycairo>=1.18.1 PyGObject>=3.34.0
+  ```
+
+*Arch / Manjaro*
+  ```
+  sudo pacman -S cairo gobject-introspection gtk3
+  pip3 install pycairo PyGObject
   ```
 
 # Ubuntu/Debian family
